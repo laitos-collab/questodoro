@@ -1,0 +1,11 @@
+{
+  "format_version": 1,
+  "version": 1,
+  "fields": {
+    "focus_min": { "type": "integer", "label": "Focus (minutes)", "default": 25, "min": 1, "max": 120, "step": 1 },
+    "short_min": { "type": "integer", "label": "Short break (minutes)", "default": 5, "min": 1, "max": 60, "step": 1 },
+    "long_min": { "type": "integer", "label": "Long break (minutes)", "default": 15, "min": 1, "max": 60, "step": 1 },
+    "rounds": { "type": "integer", "label": "Focus sessions before a long break", "default": 4, "min": 2, "max": 4, "step": 1 },
+    "auto_break": { "type": "boolean", "label": "Start breaks automatically", "default": true }
+  }
+}
